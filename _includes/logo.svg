@@ -1,0 +1,6 @@
+<svg class="lobe-mark" viewBox="320 170 580 530" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Peachy Brainz peach-lobe mark">
+  <ellipse cx="530" cy="440" rx="200" ry="250" fill="#FFB48A"/>
+  <ellipse cx="690" cy="440" rx="200" ry="250" fill="#F07EA5"/>
+  <rect x="600" y="230" width="18" height="60" rx="9" fill="#3A2418"/>
+  <path d="M620 190 C700 190 740 230 740 270 C660 270 620 230 620 190 Z" fill="#2549C7"/>
+</svg>

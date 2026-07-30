@@ -1,0 +1,330 @@
+---
+---
+
+/* Peachy Brainz — brand guide v1.0.
+   Flat planes, hard edges. No shadows, no gradients, no rounded corners
+   except the badge pill. Cal carries the page; rosa does the shouting. */
+
+:root {
+  --rosa: #E8447A;
+  --cobalt: #2549C7;
+  --ochre: #E0A020;
+  --peach: #FFB48A;
+  --blossom: #F07EA5;
+  --flesh: #FFE3DC;
+  --cal: #F7F1E8;
+  --stem: #3A2418;
+  --ink: #1A1416;
+
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+
+  --measure: 68rem;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--cal);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 24px;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--cobalt); }
+
+::selection { background: var(--ochre); color: var(--ink); }
+
+/* Type scale */
+
+.display-xl,
+.display-l,
+.heading {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 0.88;
+  text-transform: none;
+}
+
+.display-xl { font-size: clamp(3.25rem, 10vw, 6.5rem); }
+.display-l { font-size: clamp(2.5rem, 7vw, 4.75rem); }
+.heading { font-size: clamp(1.75rem, 4vw, 2.375rem); letter-spacing: -0.03em; line-height: 1; }
+
+.lead {
+  font-size: 19px;
+  line-height: 29px;
+}
+
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+/* Header */
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem var(--gutter);
+  background: var(--cal);
+  border-bottom: 2px solid var(--ink);
+}
+
+.site-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.lobe-mark { width: 34px; height: 32px; }
+
+.site-wordmark {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: -0.03em;
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.site-nav a {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cobalt);
+  text-decoration: none;
+}
+
+.site-nav a:hover { color: var(--ink); }
+
+/* Hero — the one big rosa field */
+
+.hero {
+  background: var(--rosa);
+  color: var(--cal);
+  padding: clamp(4rem, 12vw, 8rem) var(--gutter);
+}
+
+.hero-inner { max-width: var(--measure); margin: 0 auto; }
+
+.hero-title { color: var(--cal); }
+.hero-title span { display: block; }
+
+.hero-tagline {
+  color: var(--flesh);
+  margin-top: 1.75rem;
+  max-width: 34rem;
+}
+
+.hero-meta {
+  color: var(--flesh);
+  display: block;
+  margin-top: 2.5rem;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  list-style: none;
+}
+
+.badges li {
+  background: var(--ochre);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+}
+
+/* Sections */
+
+.section {
+  padding: clamp(3.5rem, 9vw, 6rem) var(--gutter);
+}
+
+.section-inner { max-width: var(--measure); margin: 0 auto; }
+
+.section-kicker { color: var(--cobalt); display: block; margin-bottom: 0.75rem; }
+
+.section .heading { margin-bottom: 2rem; }
+
+/* Games */
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2.5rem 2rem;
+  list-style: none;
+}
+
+.game-card a {
+  text-decoration: none;
+  color: var(--ink);
+  display: block;
+}
+
+.art-frame {
+  border: 2px solid var(--ink);
+  background: var(--flesh);
+}
+
+.art-frame img { width: 100%; aspect-ratio: 616 / 353; object-fit: cover; }
+
+.art-frame figcaption { padding: 0.4rem 0.6rem; border-top: 2px solid var(--ink); }
+
+.game-card .mono-label { display: block; margin-top: 0.75rem; color: var(--stem); }
+
+.game-card h3 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.6rem;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+  margin-top: 0.4rem;
+}
+
+.game-card p { margin-top: 0.5rem; }
+
+.game-card a:hover h3 { color: var(--cobalt); }
+
+/* Empty state — deadpan, no confetti */
+
+.games-empty {
+  border: 2px solid var(--ink);
+  padding: clamp(2rem, 6vw, 3.5rem);
+  max-width: 40rem;
+}
+
+.games-empty .lead { margin-bottom: 0.75rem; }
+
+.games-empty .mono-label { color: var(--stem); }
+
+/* Press strip — peach on ink, the horror default */
+
+.press-strip {
+  background: var(--ink);
+  color: var(--peach);
+}
+
+.press-strip .section-kicker { color: var(--peach); }
+
+.press-strip .lead { max-width: 44rem; }
+
+.press-strip a { color: var(--peach); }
+
+/* CTA */
+
+.cta {
+  display: inline-block;
+  background: var(--rosa);
+  color: var(--cal);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.8rem 1.4rem;
+  border: 2px solid var(--ink);
+}
+
+.cta:hover { background: var(--cobalt); color: var(--cal); }
+
+/* Game detail page */
+
+.game-page {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: clamp(3rem, 8vw, 5rem) var(--gutter);
+}
+
+.game-page-header .mono-label { color: var(--cobalt); }
+
+.game-page-header h1 { margin: 0.5rem 0 1rem; }
+
+.game-page .art-frame { margin: 2.5rem 0; }
+
+.game-page-body { max-width: 44rem; }
+
+.game-page-body p { margin-bottom: 1rem; }
+
+.game-page .cta { margin-top: 1.5rem; }
+
+.shot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+  list-style: none;
+  margin-top: 2.5rem;
+}
+
+.shot-grid .art-frame img { aspect-ratio: auto; }
+
+/* Footer */
+
+.site-footer {
+  background: var(--cal);
+  border-top: 2px solid var(--ink);
+  padding: 2.5rem var(--gutter) 3rem;
+}
+
+.footer-inner { max-width: var(--measure); margin: 0 auto; }
+
+.footer-boilerplate { max-width: 44rem; }
+
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  margin-top: 1.5rem;
+  color: var(--stem);
+}
+
+.footer-meta .mono-label { color: var(--stem); }
+
+.footer-meta a.mono-label { color: var(--cobalt); }
+
+/* 404 */
+
+.not-found {
+  background: var(--ink);
+  color: var(--peach);
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  padding: clamp(3rem, 10vw, 6rem) var(--gutter);
+}
+
+.not-found .display-l { color: var(--peach); }
+
+.not-found .lead { margin-top: 1.25rem; max-width: 34rem; }
+
+.not-found a { color: var(--cal); }
+
+@media (max-width: 600px) {
+  .site-header { flex-direction: column; align-items: flex-start; }
+}

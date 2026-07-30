@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} — {{ site.tagline }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | strip_newlines | strip }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ page.title | default: site.title }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | strip_newlines | strip }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=DM+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-brand" href="{{ '/' | relative_url }}">
+      {% include logo.svg %}
+      <span class="site-wordmark">Peachy&nbsp;Brainz</span>
+    </a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="{{ '/#games' | relative_url }}">Games</a>
+      <a href="{{ '/#studio' | relative_url }}">Studio</a>
+      <a href="mailto:{{ site.email }}">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer class="site-footer" id="studio">
+    <div class="footer-inner">
+      <p class="footer-boilerplate">
+        Peachy Brainz is an independent game studio in Atlanta, Georgia, making
+        puzzle, party and horror games. Sweet on the outside, strange all the way through.
+      </p>
+      <div class="footer-meta">
+        <span class="mono-label">Atlanta, GA · Est. 2026</span>
+        <a class="mono-label" href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <span class="mono-label">© {{ 'now' | date: '%Y' }} Peachy Brainz</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,38 @@
+---
+layout: default
+---
+<article class="game-page">
+  <header class="game-page-header">
+    <p class="mono-label">{{ page.status | default: "In development" }}{% if page.platforms %} · {{ page.platforms | join: " / " }}{% endif %}{% if page.release %} · {{ page.release }}{% endif %}</p>
+    <h1 class="display-l">{{ page.title }}</h1>
+    {% if page.blurb %}<p class="lead">{{ page.blurb }}</p>{% endif %}
+  </header>
+
+  {% if page.key_art %}
+  <figure class="art-frame">
+    <img src="{{ page.key_art | relative_url }}" alt="{{ page.key_art_alt | default: page.title }}">
+    {% if page.key_art_caption %}<figcaption class="mono-label">{{ page.key_art_caption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+
+  <div class="game-page-body">
+    {{ content }}
+  </div>
+
+  {% if page.screenshots %}
+  <ul class="shot-grid">
+    {% for shot in page.screenshots %}
+    <li>
+      <figure class="art-frame">
+        <img src="{{ shot.src | relative_url }}" alt="{{ shot.alt | default: page.title }}" loading="lazy">
+        {% if shot.caption %}<figcaption class="mono-label">{{ shot.caption }}</figcaption>{% endif %}
+      </figure>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if page.steam_url %}
+  <p><a class="cta" href="{{ page.steam_url }}">Wishlist on Steam</a></p>
+  {% endif %}
+</article>

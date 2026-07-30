@@ -1,0 +1,60 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="hero-inner">
+    <h1 class="display-xl hero-title"><span>Peachy</span><span>Brainz</span></h1>
+    <p class="lead hero-tagline">
+      Sweet on the outside. Strange all the way through. We make puzzles that
+      itch, party games that ruin friendships, and horror that follows you home.
+    </p>
+    <span class="mono-label hero-meta">Atlanta, GA · Est. 2026</span>
+    <ul class="badges">
+      <li>Puzzle</li>
+      <li>Party</li>
+      <li>Horror</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="games">
+  <div class="section-inner">
+    <span class="mono-label section-kicker">01 — Games</span>
+    <h2 class="heading">The shelf</h2>
+
+    {% assign games = site.games | sort: "order" %}
+    {% if games.size > 0 %}
+    <ul class="game-grid">
+      {% for game in games %}
+      <li class="game-card">
+        <a href="{{ game.url | relative_url }}">
+          {% if game.capsule %}
+          <figure class="art-frame">
+            <img src="{{ game.capsule | relative_url }}" alt="{{ game.capsule_alt | default: game.title }}">
+          </figure>
+          {% endif %}
+          <span class="mono-label">{{ game.status | default: "In development" }}{% if game.platforms %} · {{ game.platforms | join: " / " }}{% endif %}{% if game.release %} · {{ game.release }}{% endif %}</span>
+          <h3>{{ game.title }}</h3>
+          {% if game.blurb %}<p>{{ game.blurb }}</p>{% endif %}
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <div class="games-empty">
+      <p class="lead">Nothing on the shelf yet. Something is ripening in the back room.</p>
+      <span class="mono-label">First title — in development</span>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section press-strip">
+  <div class="section-inner">
+    <span class="mono-label section-kicker">02 — The studio</span>
+    <p class="lead">
+      A game studio built on Georgia sunshine. Press and business:
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>.
+    </p>
+  </div>
+</section>
