@@ -268,6 +268,9 @@ a { color: var(--cobalt); }
 
 .game-page .art-frame { margin: 2.5rem 0; }
 
+/* Key art is a wide showcase plate — show it whole, don't crop to capsule ratio. */
+.game-page > .art-frame img { aspect-ratio: auto; }
+
 .game-page-body { max-width: 44rem; }
 
 .game-page-body p { margin-bottom: 1rem; }
@@ -276,7 +279,7 @@ a { color: var(--cobalt); }
 
 .shot-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(170px, 100%), 1fr));
   gap: 1.5rem;
   list-style: none;
   margin-top: 2.5rem;
