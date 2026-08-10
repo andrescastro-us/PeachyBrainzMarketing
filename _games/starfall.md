@@ -7,24 +7,24 @@ blurb: A cozy cluster puzzle about putting the night sky back where it goes.
 capsule: /assets/games/starfall/capsule.png
 capsule_alt: Starfall — a pixel-art Earth drawn in glowing stars under a scattered sky
 key_art: /assets/games/starfall/showcase.png
-key_art_alt: Three Starfall screens — revealing the Spacesuit sky, the chapter list, and the mission codex
+key_art_alt: Three Starfall screens — Planet Earth restored, the Lantern Angler mid-pour, and the mission codex
 key_art_caption: STARFALL · IOS · IN DEVELOPMENT
 screenshots:
   - src: /assets/games/starfall/shot-reveal.png
-    alt: The Spacesuit sky nearly restored, 375 of 377 stars placed
+    alt: Planet Earth restored, 412 of 412 stars placed, the sky is whole
     caption: REVEAL — THE PICTURE IN THE STARS
   - src: /assets/games/starfall/shot-pour.png
-    alt: A cluster of white stars filling connected spots on the Spacesuit board
+    alt: The Lantern Angler mid-solve, 474 of 952 stars placed, indigo stars stored in the tray
     caption: POUR — STARS INTO PLACE
   - src: /assets/games/starfall/shot-solve.png
-    alt: Chapter list for Mission 1, Leaving Home, from Spacesuit through Mercury
-    caption: SOLVE — HUNDREDS OF SKIES
+    alt: The codex listing story missions — Leaving Home, First Contact, Wormholes, The Nebula Sea
+    caption: SOLVE — 400+ SKIES
   - src: /assets/games/starfall/shot-unwind.png
-    alt: Planet Earth restored, 412 of 412 stars placed, the sky is whole
+    alt: Planet Earth half restored, 204 of 412 stars placed, blue stars in the tray
     caption: UNWIND — NO TIMERS, NO LIVES
   - src: /assets/games/starfall/shot-explore.png
-    alt: The codex listing story missions — Leaving Home, Constellations, Wormholes, First Contact
-    caption: EXPLORE — EARTH TO DEEP SPACE
+    alt: The Lantern Angler fully restored, 952 of 952 stars placed
+    caption: EXPLORE — FROM EARTH TO DEEP SPACE
 ---
 Each sky is a picture drawn in stars, and every star starts somewhere it
 shouldn't. Tap a cluster of matching strays to pick it up, then tap a glowing
